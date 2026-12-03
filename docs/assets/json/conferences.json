@@ -341,9 +341,9 @@
   {
     "title": "Arts, Health & Social Prescribing Event – University of Rome Tor Vergata",
     "subtitle": "Software demo | 2 December 2026",
-    "body": "I demoed OBL (Open Badge Learning), my collaborative learning app with digital badges, on the RESTART project's digital totems at Tor Vergata's Arts, Health & Social Prescribing event. Visitors could view their badges, track their progress and join activities right on the totem.",
+    "body": "I demoed RESTART Totem, the interactive touchscreen kiosk I built for the University of Rome Tor Vergata as part of the RESTART / Net4Future project. It's an Electron app in Italian and English that runs on the RESTART digital totems, mostly offline. Visitors can:\n- enter a Unity virtual museum\n- read the five RESTART comic episodes\n- rotate and zoom 10 Roman artefacts and 16 anatomical models, with object-based learning hotspots\n- meet Romolo, the RESTART assistant, and scan a QR code to chat with him on their phone\n- find classrooms and labs on the campus map, and test the network speed\n- play Connetti Tor Vergata, a 60-second campus game with high scores\nStaff get a PIN-protected menu with usage statistics and CSV export.",
     "img": "/assets/images/restart-totem-demo-2026.jpg",
-    "tags": "Demo, RESTART, Open Badges, Collaborative Learning, Tor Vergata",
+    "tags": "Demo, RESTART, Interactive Kiosk, Electron, Tor Vergata",
     "group": "Posters & showcases",
     "year": "2026"
   }
