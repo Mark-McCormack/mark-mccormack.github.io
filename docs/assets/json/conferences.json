@@ -337,5 +337,14 @@
     "tags": "Talk, Webinar, EDEN, AI in Education, Collaboration",
     "group": "Keynotes & invited talks",
     "year": "2026"
+  },
+  {
+    "title": "Arts, Health & Social Prescribing Event – University of Rome Tor Vergata",
+    "subtitle": "Software demo | 2 December 2026",
+    "body": "I demoed OBL (Open Badge Learning), my collaborative learning app with digital badges, on the RESTART project's digital totems at Tor Vergata's Arts, Health & Social Prescribing event. Visitors could view their badges, track their progress and join activities right on the totem.",
+    "img": "/assets/images/restart-totem-demo-2026.jpg",
+    "tags": "Demo, RESTART, Open Badges, Collaborative Learning, Tor Vergata",
+    "group": "Posters & showcases",
+    "year": "2026"
   }
 ]
